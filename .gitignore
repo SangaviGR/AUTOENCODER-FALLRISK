@@ -1,0 +1,21 @@
+# Virtual environment
+autogait_env/
+env/
+venv/
+
+# Large folders
+data/
+datasets/
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Images and videos
+*.jpg
+*.png
+*.mp4
+
+# Logs
+*.log
